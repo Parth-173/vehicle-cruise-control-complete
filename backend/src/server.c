@@ -1,7 +1,3 @@
-/*
-   Premium Cruise Control + ACC Simulation Server
-*/
-
 #define _CRT_SECURE_NO_WARNINGS
 #include <winsock2.h>
 #include <ws2tcpip.h>
