@@ -9,7 +9,7 @@ int cruise_on = 0;
 int acc_on = 0;
 
 double throttle = 0;        // 0..1
-double rpm = 800;           // idle
+double rpm = 800;           
 int gear = 1;
 
 // ====================== PHYSICS CONSTANTS =======================

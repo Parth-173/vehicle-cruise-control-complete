@@ -1,0 +1,32 @@
+/build/
+/backend/build/
+/*.exe
+*.dll
+*.o
+*.obj
+
+# Cache and temp
+*.log
+*.tmp
+
+# VS Code settings
+.vscode/
+*.code-workspace
+
+# OS / System files
+.DS_Store
+Thumbs.db
+
+# Node modules (if added later)
+node_modules/
+
+# Python cache (if scripts added later)
+__pycache__/
+*.pyc
+
+# Backup files
+*.bak
+*.old
+
+# Frontend generated files (if bundler added)
+dist/
